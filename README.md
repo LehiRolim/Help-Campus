@@ -83,3 +83,5 @@ Users can register, submit reports, and track their status. University staff can
 ## Academic Project
 
 Developed for the **Mobile Platform Development** course at the University of Fortaleza (UNIFOR).
+
+This project will be famous and prosper, trust us.
